@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#10120f">
+  <meta name="description" content="MIZCYR — a premium fitness experience demo. Train with purpose, fuel your body and track your progress.">
+  <title>MIZCYR — Build Your Stronger Self</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="announcement"><span class="pulse"></span> THE WORK IS THE REWARD <span class="announcement-line"></span> YOUR NEXT CHAPTER STARTS HERE</div>
+  <header class="site-header" id="top">
+    <a class="brand" href="#home" aria-label="Mizcyr home"><span class="brand-mark">M<span>✳</span></span><span>MIZCYR<span class="brand-period">.</span></span></a>
+    <nav class="desktop-nav" aria-label="Main navigation">
+      <a href="#home" class="active">Home</a><a href="#workouts">Workouts</a><a href="#coaches">Coaches</a><a href="#nutrition">Nutrition</a><a href="#progress">Progress</a><a href="#about">About</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-btn theme-toggle" aria-label="Switch colour theme" title="Switch theme"><span class="theme-icon">☼</span></button>
+      <a class="btn btn-small btn-primary desktop-join" href="#progress">Start training <span>↗</span></a>
+      <button class="menu-toggle icon-btn" aria-label="Open navigation" aria-expanded="false"><span></span><span></span></button>
+    </div>
+  </header>
+  <div class="mobile-nav" aria-hidden="true">
+    <a href="#home">Home <span>01</span></a><a href="#workouts">Workouts <span>02</span></a><a href="#coaches">Coaches <span>03</span></a><a href="#nutrition">Nutrition <span>04</span></a><a href="#progress">Progress <span>05</span></a><a href="#about">About <span>06</span></a>
+    <a class="btn btn-primary" href="#progress">Start training ↗</a>
+  </div>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-image"></div><div class="hero-shade"></div>
+      <div class="hero-content reveal">
+        <div class="eyebrow"><span class="eyebrow-dot"></span> PERFORMANCE • COMMUNITY • PROGRESS</div>
+        <h1>BUILD YOUR<br><span>STRONGER</span> SELF<span class="lime">.</span></h1>
+        <p>Train with purpose. Fuel your body. Track your progress. Become your strongest version — one session at a time.</p>
+        <div class="hero-actions"><a href="#workouts" class="btn btn-primary">Explore workouts <span>↗</span></a><a href="#about" class="btn btn-glass">Discover MIZCYR <span>↓</span></a></div>
+        <div class="hero-foot"><span>01 / 04</span><span class="hero-foot-line"></span><span>MADE FOR THE MOMENT YOU DECIDE.</span></div>
+      </div>
+      <div class="hero-side-note">NO SHORTCUTS. JUST SHOW UP.</div>
+      <div class="hero-stats">
+        <div><strong class="counter" data-count="24">0</strong><span>TRAINING PLANS</span></div>
+        <div><strong class="counter" data-count="12">0</strong><span>DEMO COACHES</span></div>
+        <div><strong class="counter" data-count="365">0</strong><span>DAYS TO GROW</span></div>
+      </div>
+    </section>
+
+    <section class="ticker" aria-label="Training philosophy"><div class="ticker-track"><span>MOVE WITH INTENTION <b>✳</b> BUILD YOUR BASE <b>✳</b> STAY CURIOUS <b>✳</b> SHOW UP AGAIN <b>✳</b> MOVE WITH INTENTION <b>✳</b> BUILD YOUR BASE <b>✳</b> STAY CURIOUS <b>✳</b> SHOW UP AGAIN <b>✳</b></span></div></section>
+
+    <section class="section workout-section" id="workouts">
+      <div class="section-head reveal"><div><div class="eyebrow">01 — THE TRAINING FLOOR</div><h2>Find your <em>flow.</em></h2></div><p>Good training meets you where you are. Choose a session, make it yours, and build consistency at your own pace.</p></div>
+      <div class="feature-workout reveal">
+        <div class="feature-photo"><img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=1200&q=85" alt="Modern gym training floor"><span class="photo-tag">TODAY'S PICK</span></div>
+        <div class="feature-copy"><div class="feature-top"><span class="pill">WORKOUT OF THE DAY</span><span class="duration">↗ 35 MIN</span></div><h3>Full-body<br>foundation</h3><p>A balanced session built around familiar movement patterns. Adjust the pace and resistance to suit your experience.</p><div class="feature-meta"><span>◉ All levels</span><span>◉ Minimal equipment</span></div><button class="text-link" data-open-workout="full-body-foundation">Explore session <span>↗</span></button></div>
+      </div>
+      <div class="filter-row"><div class="filter-tabs" id="workoutFilters"><button class="filter active" data-filter="all">All sessions</button><button class="filter" data-filter="upper">Upper body</button><button class="filter" data-filter="lower">Lower body</button><button class="filter" data-filter="cardio">Cardio</button><button class="filter" data-filter="core">Core</button><button class="filter" data-filter="mobility">Mobility</button></div><label class="search-box"><span>⌕</span><input id="workoutSearch" type="search" placeholder="Find a workout..." aria-label="Search workouts"></label></div>
+      <div class="workout-grid" id="workoutGrid"></div>
+      <div class="center-note">NEW SESSIONS, SAME COMMITMENT. <span>✳</span></div>
+    </section>
+
+    <section class="challenge-band">
+      <div class="challenge-bg"></div><div class="challenge-content reveal"><div class="eyebrow"><span class="eyebrow-dot"></span> THE COMMUNITY BOARD</div><h2>Small steps.<br><em>Big energy.</em></h2><p>Take on the 3-session week challenge. Pick any three sessions, log them in your progress space, and celebrate showing up.</p><a href="#progress" class="btn btn-primary">Take the challenge <span>↗</span></a></div>
+      <div class="challenge-stamp"><span>THE</span><strong>3</strong><span>SESSION<br>CHALLENGE</span><b>✳</b></div>
+    </section>
+
+    <section class="section coaches-section" id="coaches">
+      <div class="section-head reveal"><div><div class="eyebrow">02 — YOUR CORNER TEAM</div><h2>Meet your <em>toon coaches.</em></h2></div><p>Meet the MIZCYR animated crew — original fictional characters with their own training specialties and personalities.</p></div>
+      <div class="coach-grid" id="coachGrid"></div>
+    </section>
+
+    <section class="section goals-section" id="goals">
+      <div class="section-head reveal"><div><div class="eyebrow">03 — YOUR DIRECTION</div><h2>Make it <em>personal.</em></h2></div><p>Choose what matters to you right now. Get a simple starting point that fits your experience, equipment and available time.</p></div>
+      <div class="goal-panel reveal">
+        <div class="goal-form">
+          <label class="form-label">01 / WHAT ARE YOU WORKING TOWARDS?</label>
+          <div class="choice-grid" id="goalChoices">
+            <button class="choice selected" data-goal="General fitness"><span>✳</span>General fitness</button><button class="choice" data-goal="Strength development"><span>↗</span>Strength</button><button class="choice" data-goal="Endurance"><span>◌</span>Endurance</button><button class="choice" data-goal="Mobility"><span>⌁</span>Mobility</button><button class="choice" data-goal="Sports performance"><span>◎</span>Sports performance</button><button class="choice" data-goal="Healthy habits"><span>＋</span>Healthy habits</button>
+          </div>
+          <div class="form-split"><label><span class="form-label">02 / YOUR EXPERIENCE</span><select id="experience"><option>New to training</option><option>Some experience</option><option>Experienced</option></select></label><label><span class="form-label">03 / AVAILABLE TIME</span><select id="duration"><option value="20">20 minutes</option><option value="30" selected>30 minutes</option><option value="45">45 minutes</option><option value="60">60 minutes</option></select></label></div>
+          <label class="form-label">04 / EQUIPMENT</label><div class="equipment-row"><label><input type="radio" name="equipment" value="Any" checked> Any</label><label><input type="radio" name="equipment" value="Bodyweight"> Bodyweight</label><label><input type="radio" name="equipment" value="Gym"> Full gym</label></div>
+          <button class="btn btn-primary generate-btn" id="generatePlan">Build my starting plan <span>↗</span></button>
+        </div>
+        <div class="recommendation" id="recommendation"><div class="recommendation-icon">✳</div><span class="pill">YOUR STARTING POINT</span><h3>A plan that<br>moves with you.</h3><p>Select your preferences and we'll suggest a simple session to get you moving.</p><div class="recommendation-foot">GENERAL GUIDANCE • NOT MEDICAL ADVICE</div></div>
+      </div>
+      <p class="disclaimer">Recommendations are general educational suggestions, not medical advice or a promise of results. If you have health concerns or are unsure what activity is suitable, speak with a qualified professional.</p>
+    </section>
+
+    <section class="section nutrition-section" id="nutrition">
+      <div class="section-head reveal"><div><div class="eyebrow">04 — FUEL THE EVERYDAY</div><h2>Eat well. <em>Feel ready.</em></h2></div><p>Food is about nourishment, enjoyment and energy. Explore balanced meal ideas and build a flexible day that works for you.</p></div>
+      <div class="nutrition-layout">
+        <div class="food-grid" id="foodGrid"></div>
+        <aside class="meal-planner">
+          <div class="planner-head"><div><span class="eyebrow">YOUR DAILY MIX</span><h3>Meal planner<span class="lime">.</span></h3></div><span class="planner-icon">＋</span></div>
+          <p>Save a few ideas for your day. This is a flexible inspiration list, not a strict meal plan.</p>
+          <div class="meal-list" id="mealList"><div class="empty-state">Your meal ideas will appear here.<br>Explore the food cards to add one.</div></div>
+          <div class="planner-bottom"><span id="mealCount">0 IDEAS SAVED</span><button class="text-link" id="clearMeals">Clear list ↗</button></div>
+        </aside>
+      </div>
+      <div class="nutrition-note"><span>✳</span><p><strong>Keep it balanced.</strong> Include a variety of foods, drink water regularly and enjoy meals that fit your needs, culture and preferences.</p></div>
+    </section>
+
+    <section class="quote-section">
+      <div class="quote-mark">“</div><div class="eyebrow">A NOTE TO YOUR FUTURE SELF</div><blockquote id="quoteText">You don't need a perfect plan. You need a next step you can repeat.</blockquote><div class="quote-author" id="quoteAuthor">— THE MIZCYR MINDSET</div><div class="quote-actions"><button class="quote-btn" id="nextQuote" aria-label="Next quote">↻</button><button class="quote-btn" id="favoriteQuote" aria-label="Save quote">♡</button></div><div class="quote-saved" id="quoteSaved">SAVED TO YOUR FAVOURITES</div>
+    </section>
+
+    <section class="section progress-section" id="progress">
+      <div class="section-head reveal"><div><div class="eyebrow">05 — YOUR MOMENTUM</div><h2>Progress, <em>not perfection.</em></h2></div><p>Your training space is personal. Log sessions, set a goal and notice the consistency you're building.</p></div>
+      <div class="demo-banner"><span>●</span> DEMO DASHBOARD <i>Data is stored locally in this browser only. No account or server sync.</i></div>
+      <div class="dashboard-grid">
+        <div class="stat-card"><span>SESSIONS LOGGED</span><strong id="sessionCount">00</strong><small>Every session counts</small><div class="stat-spark">↗</div></div>
+        <div class="stat-card"><span>THIS WEEK</span><strong id="weekCount">00</strong><small>Sessions this week</small><div class="stat-spark">✳</div></div>
+        <div class="stat-card"><span>GOAL PROGRESS</span><strong id="goalPercent">0<span>%</span></strong><small id="goalCaption">Set a weekly target</small><div class="mini-progress"><span id="goalBar"></span></div></div>
+      </div>
+      <div class="progress-columns">
+        <div class="dashboard-card">
+          <div class="dash-head"><div><span class="eyebrow">ACTIVITY OVERVIEW</span><h3>Your week</h3></div><span class="pill">LAST 7 DAYS</span></div>
+          <div class="chart" id="weeklyChart" aria-label="Weekly workout activity chart"></div>
+          <div class="chart-legend"><span><i></i> Sessions completed</span><span id="weeklyTotal">0 sessions this week</span></div>
+        </div>
+        <div class="dashboard-card goal-card">
+          <div class="dash-head"><div><span class="eyebrow">A GOAL TO GROW INTO</span><h3>Weekly target</h3></div><span class="target-icon">◎</span></div>
+          <p>Choose a realistic number of sessions to aim for this week. You can change it any time.</p>
+          <div class="goal-control"><button id="goalMinus" aria-label="Decrease weekly goal">−</button><strong id="goalTarget">3</strong><button id="goalPlus" aria-label="Increase weekly goal">＋</button><span>SESSIONS / WEEK</span></div>
+          <button class="btn btn-outline full-btn" id="saveGoal">Save weekly target</button>
+        </div>
+      </div>
+      <div class="log-layout">
+        <form class="log-form dashboard-card" id="logForm"><div class="dash-head"><div><span class="eyebrow">ADD TO YOUR STORY</span><h3>Log a session</h3></div><span class="form-star">✳</span></div>
+          <label>Workout<select id="logWorkout" required></select></label><div class="form-split"><label>Date<input type="date" id="logDate" required></label><label>Duration (min)<input type="number" id="logDuration" min="1" max="300" value="30" required></label></div>
+          <label>Session notes <textarea id="logNotes" rows="2" placeholder="How did it feel? (optional)"></textarea></label><button class="btn btn-primary full-btn" type="submit">Save session <span>↗</span></button>
+        </form>
+        <div class="history-card dashboard-card"><div class="dash-head"><div><span class="eyebrow">THE WORK ADDS UP</span><h3>Recent activity</h3></div><button class="text-link" id="resetProgress">Reset demo data ↗</button></div><div id="historyList" class="history-list"><div class="empty-state">Your completed sessions will show up here.</div></div></div>
+      </div>
+      <div class="achievement-row"><div class="achievement-icon">✳</div><div><span class="eyebrow">YOUR FIRST MILESTONE</span><strong id="achievementText">Your journey starts with one session.</strong><p>Log a workout to unlock your first achievement.</p></div><span class="achievement-badge" id="achievementBadge">LOCKED</span></div>
+    </section>
+
+    <section class="about-section" id="about"><div class="about-photo"><img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=1100&q=85" alt="Athlete training in a gym"></div><div class="about-copy reveal"><div class="eyebrow">06 — WHY MIZCYR</div><h2>Built on effort.<br><em>Open to everyone.</em></h2><p>MIZCYR is a concept built around a simple idea: fitness should feel empowering, welcoming and sustainable. No comparison. No perfect starting point. Just space to learn, move and keep showing up.</p><p>We believe the best routine is one that respects your life, celebrates small wins and makes room for progress in every form.</p><a href="#workouts" class="text-link">Find your next session <span>↗</span></a><div class="about-signature">MOVE YOUR WAY. <span>✳</span></div></div></section>
+  </main>
+
+  <footer class="footer"><div class="footer-top"><a class="brand footer-brand" href="#top"><span class="brand-mark">M<span>✳</span></span><span>MIZCYR<span class="brand-period">.</span></span></a><p>TRAIN WITH PURPOSE.<br>LIVE WITH MOMENTUM.</p><a class="back-top" href="#top">BACK TO TOP ↑</a></div><div class="footer-bottom"><span>© 2026 MIZCYR FITNESS EXPERIENCE</span><span>CONCEPT WEBSITE • DEMO PROJECT</span><span>MADE FOR THE EVERYDAY ATHLETE <b>✳</b></span></div></footer>
+
+  <div class="modal-backdrop" id="modalBackdrop" aria-hidden="true"><div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><button class="modal-close" id="modalClose" aria-label="Close modal">×</button><div id="modalContent"></div></div></div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
